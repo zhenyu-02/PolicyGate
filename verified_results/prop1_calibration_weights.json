@@ -1,0 +1,179 @@
+{
+  "description": "Universal 5-scalar Proposition 1 decoding parameters [lambda, alpha_g, tau_g, alpha_s, tau_s] fitted strictly on Aegis-2.0 Validation (zero per-policy parameters).",
+  "parameter_order": [
+    "lambda",
+    "alpha_g",
+    "tau_g",
+    "alpha_s",
+    "tau_s"
+  ],
+  "granite_dense_2b_l4": {
+    "standard_lora_s42": [
+      0.0228,
+      0.9693,
+      0.0139,
+      0.8798,
+      1.6606
+    ],
+    "policygate_kl_lora_s42": [
+      0.0536,
+      0.8386,
+      0.0086,
+      0.6613,
+      2.055
+    ],
+    "standard_lora_s43": [
+      0.0,
+      0.9642,
+      0.2845,
+      0.9001,
+      1.8718
+    ],
+    "policygate_kl_lora_s43": [
+      0.1373,
+      0.839,
+      0.0955,
+      0.7593,
+      2.0565
+    ],
+    "standard_lora_s44": [
+      0.0,
+      0.9719,
+      0.0049,
+      0.8575,
+      1.2811
+    ],
+    "policygate_kl_lora_s44": [
+      0.0001,
+      0.8814,
+      0.2375,
+      0.652,
+      1.6201
+    ]
+  },
+  "granite_moe_3b_a800m_l4": {
+    "standard_lora_s42": [
+      0.4203,
+      1.0554,
+      0.0266,
+      0.9828,
+      2.0254
+    ],
+    "policygate_kl_lora_s42": [
+      0.3593,
+      1.0983,
+      -0.3089,
+      0.7479,
+      2.6531
+    ],
+    "standard_lora_s43": [
+      0.0,
+      1.0098,
+      0.0056,
+      0.956,
+      1.5607
+    ],
+    "policygate_kl_lora_s43": [
+      0.2892,
+      1.0638,
+      -0.273,
+      0.7275,
+      2.7364
+    ],
+    "standard_lora_s44": [
+      0.4431,
+      1.0067,
+      -0.0775,
+      0.9083,
+      2.2853
+    ],
+    "policygate_kl_lora_s44": [
+      0.1747,
+      1.0425,
+      -0.1765,
+      0.666,
+      2.2723
+    ]
+  },
+  "granite_dense_2b_a100_ablation": {
+    "standard_lora_s42": [
+      0.0,
+      1.0058,
+      0.0023,
+      0.8642,
+      1.6798
+    ],
+    "standard_lora_s43": [
+      0.0,
+      0.894,
+      0.0097,
+      0.9036,
+      1.7724
+    ],
+    "standard_lora_s44": [
+      0.0,
+      0.9269,
+      0.0049,
+      0.8716,
+      1.1599
+    ],
+    "margin_only_s43": [
+      0.144,
+      0.823,
+      0.0134,
+      0.6737,
+      2.8089
+    ],
+    "margin_only_s44": [
+      0.0,
+      0.8483,
+      0.0003,
+      0.6355,
+      1.8718
+    ],
+    "kl_only_s43": [
+      0.198,
+      0.8777,
+      0.0844,
+      0.939,
+      1.9287
+    ],
+    "kl_only_s44": [
+      0.0972,
+      0.8738,
+      0.0365,
+      0.9604,
+      1.0962
+    ],
+    "policygate_kl_lora_s43": [
+      0.118,
+      0.8526,
+      0.0972,
+      0.6914,
+      2.3151
+    ],
+    "policygate_kl_lora_s44": [
+      0.0,
+      0.8644,
+      0.0092,
+      0.6638,
+      1.4467
+    ]
+  },
+  "qwen25_3b_instruct_a100": {
+    "standard_lora_s44": [
+      0.0,
+      0.9272,
+      0.065,
+      0.9524,
+      0.9302
+    ],
+    "policygate_kl_lora_s44": [
+      0.4879,
+      0.6563,
+      -0.7726,
+      0.8332,
+      2.4999
+    ]
+  }
+}

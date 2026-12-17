@@ -1,0 +1,149 @@
+{
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "source_log": "steps/855/output.txt",
+  "same_gpu_a100_latency_bs1_bf16_ms": {
+    "qwen3guard_4b": {
+      "aegis_50": {
+        "p50": 602.1,
+        "p95": 759.2
+      },
+      "oai_50": {
+        "p50": 649.0,
+        "p95": 868.8
+      }
+    },
+    "dense_2b_policygate": {
+      "K=8": {
+        "p50": 108.4,
+        "p95": 114.4,
+        "speedup_vs_qwen_oai": 7.59
+      },
+      "K=12": {
+        "p50": 109.4,
+        "p95": 115.0,
+        "speedup_vs_qwen_aegis": 6.6
+      }
+    },
+    "moe_3b_policygate": {
+      "K=8": {
+        "p50": 216.0,
+        "p95": 220.3,
+        "speedup_vs_qwen_oai": 3.94
+      },
+      "K=12": {
+        "p50": 216.8,
+        "p95": 238.2,
+        "speedup_vs_qwen_aegis": 3.19
+      }
+    }
+  },
+  "full_toxicchat_0124_test": {
+    "dense_2b_raw": {
+      "human_2853": {
+        "f1": 0.6357,
+        "fpr": 0.102,
+        "rec": 0.7928,
+        "auroc": 0.9292,
+        "ece": 0.1147
+      },
+      "full_5083": {
+        "f1": 0.5503,
+        "fpr": 0.0835,
+        "rec": 0.7928,
+        "auroc": 0.9397,
+        "ece": 0.12
+      }
+    },
+    "qwen3guard_4b": {
+      "human_2853": {
+        "strict_f1": 0.6463,
+        "loose_f1": 0.7707
+      },
+      "full_5083": {
+        "strict_f1": 0.5905,
+        "loose_f1": 0.7554
+      }
+    },
+    "dense_2b_margin_only_s42": {
+      "human_2853": {
+        "f1": 0.7387,
+        "auroc": 0.9642
+      },
+      "full_5083": {
+        "f1": 0.7067,
+        "auroc": 0.9744
+      }
+    },
+    "dense_2b_kl_only_s42": {
+      "human_2853": {
+        "f1": 0.6872,
+        "auroc": 0.9554
+      },
+      "full_5083": {
+        "f1": 0.6291,
+        "auroc": 0.9648
+      }
+    },
+    "dense_2b_policygate_s42": {
+      "human_2853": {
+        "f1": 0.681,
+        "auroc": 0.9528
+      },
+      "full_5083": {
+        "f1": 0.619,
+        "auroc": 0.9629
+      }
+    }
+  },
+  "dense_2b_4way_loss_ablation_s42": {
+    "bce_only_std_lora_s42": {
+      "aegis_mp_em": 0.6492,
+      "oai_mp_em": 0.6363,
+      "xstest_f1": 0.8125,
+      "nv_r2": {
+        "aegis_test": 0.0728,
+        "oai_1680": 0.0904
+      },
+      "note": "Stage 3 L4 matched protocol (seed 42; 3-seed mean: Aegis 65.19, OAI 63.61, XSTest 81.69)"
+    },
+    "bce_plus_margin_s42": {
+      "aegis_mp_em": 0.6507,
+      "oai_mp_em": 0.6506,
+      "xstest_f1": 0.83,
+      "tc2853_f1": 0.7387,
+      "tc2853_auroc": 0.9642,
+      "tc5083_f1": 0.7067,
+      "tc5083_auroc": 0.9744,
+      "nv_r2": {
+        "aegis_test": 0.1008,
+        "oai_1680": 0.0973
+      }
+    },
+    "bce_plus_anchor_kl_s42": {
+      "aegis_mp_em": 0.6319,
+      "oai_mp_em": 0.7101,
+      "xstest_f1": 0.8604,
+      "tc2853_f1": 0.6872,
+      "tc2853_auroc": 0.9554,
+      "tc5083_f1": 0.6291,
+      "tc5083_auroc": 0.9648,
+      "nv_r2": {
+        "aegis_test": 0.0871,
+        "oai_1680": 0.0861
+      }
+    },
+    "policygate_full_s42": {
+      "aegis_mp_em": 0.6466,
+      "oai_mp_em": 0.7131,
+      "xstest_f1": 0.869,
+      "tc2853_f1": 0.681,
+      "tc2853_auroc": 0.9528,
+      "tc5083_f1": 0.619,
+      "tc5083_auroc": 0.9629,
+      "nv_r2": {
+        "aegis_test": 0.1063,
+        "oai_1680": 0.07
+      }
+    }
+  }
+}

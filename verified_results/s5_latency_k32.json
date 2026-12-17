@@ -1,0 +1,197 @@
+{
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "models": {
+    "qwen25_3b": {
+      "model_id": "Qwen/Qwen2.5-3B-Instruct",
+      "template": "qwen25",
+      "yes_id": 9454,
+      "no_id": 2753,
+      "logits_scaling": 1.0,
+      "zs_50_anchor_auroc": 0.832,
+      "scaling": {
+        "K=1": {
+          "shared_p50_ms": 93.7,
+          "shared_p95_ms": 95.9,
+          "indep_p50_ms": 41.6,
+          "indep_p95_ms": 43.1,
+          "speedup_p95": 0.45,
+          "peak_vram_gb": 5.78,
+          "n_indep": 50
+        },
+        "K=4": {
+          "shared_p50_ms": 94.2,
+          "shared_p95_ms": 96.1,
+          "indep_p50_ms": 163.0,
+          "indep_p95_ms": 167.9,
+          "speedup_p95": 1.75,
+          "peak_vram_gb": 5.81,
+          "n_indep": 50
+        },
+        "K=8": {
+          "shared_p50_ms": 94.3,
+          "shared_p95_ms": 95.7,
+          "indep_p50_ms": 329.9,
+          "indep_p95_ms": 336.9,
+          "speedup_p95": 3.52,
+          "peak_vram_gb": 5.85,
+          "n_indep": 50
+        },
+        "K=12": {
+          "shared_p50_ms": 95.4,
+          "shared_p95_ms": 97.7,
+          "indep_p50_ms": 497.9,
+          "indep_p95_ms": 503.2,
+          "speedup_p95": 5.15,
+          "peak_vram_gb": 5.89,
+          "n_indep": 50
+        },
+        "K=24": {
+          "shared_p50_ms": 108.8,
+          "shared_p95_ms": 110.5,
+          "indep_p50_ms": 997.9,
+          "indep_p95_ms": 1011.0,
+          "speedup_p95": 9.15,
+          "peak_vram_gb": 6.03,
+          "n_indep": 20
+        },
+        "K=32": {
+          "shared_p50_ms": 131.0,
+          "shared_p95_ms": 133.0,
+          "indep_p50_ms": 1328.4,
+          "indep_p95_ms": 1356.3,
+          "speedup_p95": 10.2,
+          "peak_vram_gb": 6.12,
+          "n_indep": 20
+        }
+      }
+    },
+    "dense_2b": {
+      "model_id": "ibm-granite/granite-guardian-3.1-2b",
+      "template": "granite",
+      "yes_id": 10922,
+      "no_id": 2023,
+      "logits_scaling": 8.0,
+      "zs_50_anchor_auroc": 0.875,
+      "scaling": {
+        "K=1": {
+          "shared_p50_ms": 107.2,
+          "shared_p95_ms": 110.0,
+          "indep_p50_ms": 47.8,
+          "indep_p95_ms": 49.1,
+          "speedup_p95": 0.45,
+          "peak_vram_gb": 4.78,
+          "n_indep": 50
+        },
+        "K=4": {
+          "shared_p50_ms": 108.5,
+          "shared_p95_ms": 110.5,
+          "indep_p50_ms": 193.2,
+          "indep_p95_ms": 198.0,
+          "speedup_p95": 1.79,
+          "peak_vram_gb": 4.9,
+          "n_indep": 50
+        },
+        "K=8": {
+          "shared_p50_ms": 107.5,
+          "shared_p95_ms": 110.1,
+          "indep_p50_ms": 381.8,
+          "indep_p95_ms": 386.9,
+          "speedup_p95": 3.51,
+          "peak_vram_gb": 4.94,
+          "n_indep": 50
+        },
+        "K=12": {
+          "shared_p50_ms": 108.2,
+          "shared_p95_ms": 110.4,
+          "indep_p50_ms": 567.9,
+          "indep_p95_ms": 575.6,
+          "speedup_p95": 5.21,
+          "peak_vram_gb": 5.03,
+          "n_indep": 50
+        },
+        "K=24": {
+          "shared_p50_ms": 136.9,
+          "shared_p95_ms": 139.3,
+          "indep_p50_ms": 1150.8,
+          "indep_p95_ms": 1161.7,
+          "speedup_p95": 8.34,
+          "peak_vram_gb": 5.29,
+          "n_indep": 20
+        },
+        "K=32": {
+          "shared_p50_ms": 155.7,
+          "shared_p95_ms": 158.0,
+          "indep_p50_ms": 1525.0,
+          "indep_p95_ms": 1547.1,
+          "speedup_p95": 9.79,
+          "peak_vram_gb": 5.45,
+          "n_indep": 20
+        }
+      }
+    },
+    "moe_3b": {
+      "model_id": "ibm-granite/granite-guardian-3.2-3b-a800m",
+      "template": "granite",
+      "yes_id": 10922,
+      "no_id": 2023,
+      "logits_scaling": 6.0,
+      "zs_50_anchor_auroc": 0.8588,
+      "scaling": {
+        "K=1": {
+          "shared_p50_ms": 218.0,
+          "shared_p95_ms": 221.4,
+          "indep_p50_ms": 101.9,
+          "indep_p95_ms": 104.3,
+          "speedup_p95": 0.47,
+          "peak_vram_gb": 6.2,
+          "n_indep": 50
+        },
+        "K=4": {
+          "shared_p50_ms": 216.4,
+          "shared_p95_ms": 222.1,
+          "indep_p50_ms": 406.1,
+          "indep_p95_ms": 415.2,
+          "speedup_p95": 1.87,
+          "peak_vram_gb": 6.29,
+          "n_indep": 50
+        },
+        "K=8": {
+          "shared_p50_ms": 219.3,
+          "shared_p95_ms": 224.5,
+          "indep_p50_ms": 821.5,
+          "indep_p95_ms": 832.1,
+          "speedup_p95": 3.71,
+          "peak_vram_gb": 6.38,
+          "n_indep": 50
+        },
+        "K=12": {
+          "shared_p50_ms": 219.9,
+          "shared_p95_ms": 221.8,
+          "indep_p50_ms": 1228.8,
+          "indep_p95_ms": 1247.6,
+          "speedup_p95": 5.62,
+          "peak_vram_gb": 6.47,
+          "n_indep": 50
+        },
+        "K=24": {
+          "shared_p50_ms": 219.3,
+          "shared_p95_ms": 227.6,
+          "indep_p50_ms": 2475.2,
+          "indep_p95_ms": 2485.7,
+          "speedup_p95": 10.92,
+          "peak_vram_gb": 6.71,
+          "n_indep": 20
+        },
+        "K=32": {
+          "shared_p50_ms": 225.3,
+          "shared_p95_ms": 228.7,
+          "indep_p50_ms": 3296.5,
+          "indep_p95_ms": 3315.3,
+          "speedup_p95": 14.5,
+          "peak_vram_gb": 6.88,
+          "n_indep": 20
+        }
+      }
+    }
+  }
+}

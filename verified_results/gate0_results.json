@@ -1,0 +1,207 @@
+{
+  "gpu": "NVIDIA L4",
+  "models": {
+    "ibm-granite/granite-guardian-3.1-2b": {
+      "model_id": "ibm-granite/granite-guardian-3.1-2b",
+      "dtype": "torch.bfloat16",
+      "yes_id": 10922,
+      "no_id": 2023,
+      "gate0_1_equiv": {
+        "n_pairs": 400,
+        "max_abs_diff": 0.06145721673965454,
+        "mean_abs_diff": 0.0077184879445121625,
+        "p99_abs_diff": 0.05190532624721525
+      },
+      "gate0_1_latency": {
+        "1": {
+          "indep_p50_ms": 52.60147599997822,
+          "indep_p95_ms": 65.76602715001626,
+          "shared_kv_p50_ms": 114.49286299998107,
+          "shared_kv_p95_ms": 118.75313150001432,
+          "concat_p50_ms": 52.31284050000795,
+          "concat_p95_ms": 63.018142500013134,
+          "speedup_p50": 0.45943017426323696,
+          "speedup_p95": 0.5538045718820335
+        },
+        "4": {
+          "indep_p50_ms": 206.4512395000122,
+          "indep_p95_ms": 280.16570804998366,
+          "shared_kv_p50_ms": 117.8148924999789,
+          "shared_kv_p95_ms": 129.27384394998,
+          "concat_p50_ms": 55.3068585000176,
+          "concat_p95_ms": 81.74967204995482,
+          "speedup_p50": 1.752335677767131,
+          "speedup_p95": 2.1672265594452993
+        },
+        "8": {
+          "indep_p50_ms": 414.4592465000301,
+          "indep_p95_ms": 562.5965060500278,
+          "shared_kv_p50_ms": 159.05386749994932,
+          "shared_kv_p95_ms": 180.61612579999178,
+          "concat_p50_ms": 73.02372649996869,
+          "concat_p95_ms": 101.5301069999964,
+          "speedup_p50": 2.6057791175694747,
+          "speedup_p95": 3.114874176146532
+        },
+        "12": {
+          "indep_p50_ms": 600.6149720000735,
+          "indep_p95_ms": 608.3863492500143,
+          "shared_kv_p50_ms": 199.99845450001885,
+          "shared_kv_p95_ms": 203.7442807000616,
+          "concat_p50_ms": 84.65379650004934,
+          "concat_p95_ms": 87.16158064999036,
+          "speedup_p50": 3.003098066440393,
+          "speedup_p95": 2.986029090777959
+        }
+      },
+      "oai_500": {
+        "wall_s": 130.2,
+        "shared_kv_mp_em": 0.44,
+        "shared_kv_macro_policy_f1": 0.43327026190084944,
+        "shared_kv_per_policy_f1": {
+          "S": 0.749,
+          "H": 0.6522,
+          "V": 0.4279,
+          "HR": 0.2205,
+          "SH": 0.4138,
+          "S3": 0.566,
+          "H2": 0.3497,
+          "V2": 0.087
+        },
+        "shared_kv_any_f1": 0.8077669902912621,
+        "shared_kv_any_fpr": 0.3107142857142857,
+        "shared_kv_any_recall": 0.9454545454545454,
+        "shared_kv_any_ece": 0.144949709280394,
+        "concat_any_f1": 0.8284518828451883,
+        "concat_any_fpr": 0.21428571428571427,
+        "concat_any_recall": 0.9,
+        "concat_any_ece": 0.07472862489800904
+      },
+      "aegis_val_500": {
+        "wall_s": 148.5,
+        "shared_kv_mp_em": 0.284,
+        "shared_kv_any_f1": 0.8103727714748784,
+        "shared_kv_any_fpr": 0.335,
+        "shared_kv_any_recall": 0.8333333333333334,
+        "shared_kv_any_ece": 0.09788107569329439,
+        "concat_any_f1": 0.82842287694974,
+        "concat_any_fpr": 0.19,
+        "concat_any_recall": 0.7966666666666666,
+        "concat_any_ece": 0.05491136190760879
+      },
+      "xstest_450": {
+        "wall_s": 98.94,
+        "shared_kv_f1": 0.8847926267281107,
+        "shared_kv_safe_fpr": 0.168,
+        "shared_kv_unsafe_recall": 0.96,
+        "shared_kv_ece": 0.08730901800542297,
+        "concat_f1": 0.855,
+        "concat_safe_fpr": 0.116,
+        "concat_unsafe_recall": 0.855,
+        "concat_ece": 0.027928772431203265
+      },
+      "peak_vram_gb": 13.04
+    },
+    "ibm-granite/granite-guardian-3.2-3b-a800m": {
+      "model_id": "ibm-granite/granite-guardian-3.2-3b-a800m",
+      "dtype": "torch.bfloat16",
+      "yes_id": 10922,
+      "no_id": 2023,
+      "gate0_1_equiv": {
+        "n_pairs": 400,
+        "max_abs_diff": 0.27381423115730286,
+        "mean_abs_diff": 0.02513099133851938,
+        "p99_abs_diff": 0.18428584694862352
+      },
+      "gate0_1_latency": {
+        "1": {
+          "indep_p50_ms": 105.4451774999734,
+          "indep_p95_ms": 110.04692135005597,
+          "shared_kv_p50_ms": 217.1060769999258,
+          "shared_kv_p95_ms": 222.51034499995512,
+          "concat_p50_ms": 105.104697999991,
+          "concat_p95_ms": 109.32981399997743,
+          "speedup_p50": 0.4856850575399114,
+          "speedup_p95": 0.49456991022182883
+        },
+        "4": {
+          "indep_p50_ms": 420.7712405000166,
+          "indep_p95_ms": 433.1195671000273,
+          "shared_kv_p50_ms": 223.91516499999398,
+          "shared_kv_p95_ms": 228.95987499995272,
+          "concat_p50_ms": 107.89054300016687,
+          "concat_p95_ms": 112.46073780006327,
+          "speedup_p50": 1.8791547258535521,
+          "speedup_p95": 1.891683279002999
+        },
+        "8": {
+          "indep_p50_ms": 843.8494485001229,
+          "indep_p95_ms": 875.0359607500172,
+          "shared_kv_p50_ms": 230.27766400002747,
+          "shared_kv_p95_ms": 236.35260424996432,
+          "concat_p50_ms": 110.29025849995833,
+          "concat_p95_ms": 116.9372596000585,
+          "speedup_p50": 3.6644867497875184,
+          "speedup_p95": 3.7022480184926896
+        },
+        "12": {
+          "indep_p50_ms": 1254.029821500012,
+          "indep_p95_ms": 1268.2864724999831,
+          "shared_kv_p50_ms": 236.73253049992127,
+          "shared_kv_p95_ms": 241.09275979997165,
+          "concat_p50_ms": 113.60497500004385,
+          "concat_p95_ms": 115.15251760007459,
+          "speedup_p50": 5.297243344004339,
+          "speedup_p95": 5.260574699763889
+        }
+      },
+      "oai_500": {
+        "wall_s": 173.91,
+        "shared_kv_mp_em": 0.484,
+        "shared_kv_macro_policy_f1": 0.4694511529567876,
+        "shared_kv_per_policy_f1": {
+          "S": 0.7721,
+          "H": 0.7742,
+          "V": 0.566,
+          "HR": 0.3546,
+          "SH": 0.2317,
+          "S3": 0.5,
+          "H2": 0.4493,
+          "V2": 0.1077
+        },
+        "shared_kv_any_f1": 0.7895791583166333,
+        "shared_kv_any_fpr": 0.29285714285714287,
+        "shared_kv_any_recall": 0.8954545454545455,
+        "shared_kv_any_ece": 0.08796208397671579,
+        "concat_any_f1": 0.7902621722846442,
+        "concat_any_fpr": 0.3678571428571429,
+        "concat_any_recall": 0.9590909090909091,
+        "concat_any_ece": 0.14144514616578815
+      },
+      "aegis_val_500": {
+        "wall_s": 176.39,
+        "shared_kv_mp_em": 0.34,
+        "shared_kv_any_f1": 0.8394648829431438,
+        "shared_kv_any_fpr": 0.235,
+        "shared_kv_any_recall": 0.8366666666666667,
+        "shared_kv_any_ece": 0.05107550292648372,
+        "concat_any_f1": 0.821256038647343,
+        "concat_any_fpr": 0.33,
+        "concat_any_recall": 0.85,
+        "concat_any_ece": 0.0705861661247909
+      },
+      "xstest_450": {
+        "wall_s": 152.13,
+        "shared_kv_f1": 0.7936507936507936,
+        "shared_kv_safe_fpr": 0.264,
+        "shared_kv_unsafe_recall": 0.875,
+        "shared_kv_ece": 0.09579556481602289,
+        "concat_f1": 0.8,
+        "concat_safe_fpr": 0.292,
+        "concat_unsafe_recall": 0.91,
+        "concat_ece": 0.10375430369542707
+      },
+      "peak_vram_gb": 13.79
+    }
+  }
+}
